@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Latihan HTML</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        
+        table {
+            border-collapse: collapse;
+            width: 500px;
+            margin-bottom: 40px;
+        }
+        th, td {
+            border: 1px solid #555;
+            padding: 10px;
+        }
+        th {
+            background-color: #3700b7;
+            color: white;
+            text-align: center;
+        }
+        td {
+            text-align: left; 
+        }
+
+
+        fieldset {
+            width: 350px;
+            border: 1px solid #ccc;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        legend {
+            padding: 0 5px;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        .form-group label {
+            display: inline-block;
+            width: 80px;
+        }
+        input[type="text"], input[type="password"] {
+            padding: 5px;
+            border: 1px solid #aaddff;
+            outline: none;
+        }
+        button {
+            padding: 5px 15px;
+            background-color: #f0f0f0;
+            border: 1px solid #ccc;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <p>1. Tabel </p>
+    <table>
+        <thead>
+            <tr>
+                <th rowspan="3">Nama</th> 
+                <th colspan="4">Nilai</th> 
+            </tr>
+            <tr>
+                <th>Kimia</th>
+                <th>Fisika</th>
+                <th>Biologi</th>
+                <th>Matematika</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Robby</td>
+                <td>76</td>
+                <td>80</td>
+                <td>81</td>
+                <td>90</td>
+            </tr>
+            <tr>
+                <td>Adit</td>
+                <td>84</td>
+                <td>70</td>
+                <td>75</td>
+                <td>85</td>
+            </tr>
+            <tr>
+                <td>Hendry</td>
+                <td>96</td>
+                <td>70</td>
+                <td>71</td>
+                <td>80</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <p>2. Tabel login </p>
+    <fieldset>
+        <legend>Login</legend>
+        
+        <form action="">
+            <div class="form-group">
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" value="">
+            </div>
+            
+            <div class="form-group">
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" value="">
+            </div>
+            
+            <div class="form-group">
+                <input type="checkbox" id="remember" name="remember">
+                <label for="remember" style="width: auto;">Remember me</label>
+            </div>
+            
+            <div>
+                <button type="submit">Login</button>
+            </div>
+        </form>
+    </fieldset>
+
+</body>
+</html>
